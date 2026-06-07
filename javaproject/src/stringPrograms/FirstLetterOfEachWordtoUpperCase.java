@@ -1,0 +1,16 @@
+package stringPrograms;
+
+public class FirstLetterOfEachWordtoUpperCase {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+String s="RCB is a champion";
+String[]str=s.split(" ");
+for(int i=0; i<str.length;i++)
+{
+	String s1=str[i];
+	System.out.println(Character.toUpperCase(s1.charAt(0))+s1.substring(1)+"");
+}
+	}
+
+}
